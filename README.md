@@ -57,8 +57,7 @@ Para explorar Runway realicé una prueba de generación de imágenes.
 Introduje una descripción de una ciudad futurista nocturna, con vehículos voladores y edificios iluminados mediante luces de neón.
 La plataforma generó una imagen que representaba los elementos solicitados.
 
-<img width="2752" height="1536" alt="Agent Image - Capture a sprawling futuristic city at night from a high vantage point above a wet ele" src="https://github.com/user-attachments/assets/71aa638f-76bc-4137-816a-cbe148eef809" />
-Figura 1. Imagen generada mediante Runway ML a partir de una descripción textual. Elaboración propia (2026) con asistente de inteligencia artificial.
+<img width="2752" height="1536" alt="Agent Image - Capture a sprawling futuristic city at night from a high vantage point above a wet ele" src="https://github.com/user-attachments/assets/71aa638f-76bc-4137-816a-cbe148eef809" /> Figura 1. Imagen generada mediante Runway ML a partir de una descripción textual. Elaboración propia (2026) con asistente de inteligencia artificial.
 
 Durante la prueba también comprobé que las herramientas de generación de vídeo a las que intenté acceder requerían una suscripción de pago.
 
