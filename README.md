@@ -26,12 +26,44 @@ Ambos casos ofrecen la oportunidad de analizar cómo el software modifica nuestr
 
 ### Presentación del caso
 
+Runway (IA) es una plataforma de creación audiovisual que utiliza la inteligencia artificial para generar y transformar contenidos visuales.
+
+El interés para esta actividad reside en la combinación de herramientas de producción audiovisual con modelos de inteligencia artificial generativa.
+
+Tradicionalmente crear una escena audiovisual requería utilizar cámaras, programas de edición, herramientas de animación o aplicaciones de efectos visuales.
+Con Runway, algunas de estas tareas pueden realizarse mediante instrucciones escritas, imágenes de referencia y procesos automatizados.
+
+La plataforma constituye, por tanto, un ejemplo interesante de cómo el software modifica los procedimientos tradicionales de producción visual.
+
 ### La hibridación de medios
 
-### Análisis desde las ideas de Lev Manovich
+Para analizar Runway desde la perspectiva de Manovich, conviene identificar los elementos que se combinan.
+
+**Lenguaje natural**: el usuario describe mediante palabras aquello que quiere representar.
+
+**Creación visual**: el sistema genera imágenes o videos a partir de las instrucciones recibidas.
+
+**Automatización**: los modelos de inteligencia artificial intervienen en procesos que anteriormente requerían numerosas operaciones manuales.
+
+**Producción audiovisual**: los resultados pueden integrarse en procesos de edición animación y creación cinematografica.
+
+Lo interesante no es únicamente que estas funciones convivan dentro de una plataforma, sino que el lenguaje escrito se convierte en una forma de controlar la producción visual.
+Esta transformación permite plantear que Runway representa una hibridación entre la escritura, la creación de imágenes y los procedimientos propios de la producción audiovisual.
 
 ### Experiencia práctica y reflexión personal
 
+Para explorar Runway realicé una prueba de generación de imágenes.
+
+Introduje una descripción de una ciudad futurista nocturna, con vehículos voladores y edificios iluminados mediante luces de neón.
+La plataforma generó una imagen que representaba los elementos solicitados.
+
+Durante la prueba también comprobé que las herramientas de generación de vídeo a las que intenté acceder requerían una suscripción de pago.
+
+Esta experiencia permite plantear dos cuestiones para desarrollar el ensayo:
+
+  1. ¿Hasta qué punto el creador controla el resultado cuando utiliza instrucciones escritas en lugar de herramientas tradicionales de edición?
+  2. ¿La IA hace accesible la creación audiovisual si determinadas funciones avanzadas requieren de una suscripción?
+     
 ### Recursos multimedia
 
 ---
@@ -41,8 +73,6 @@ Ambos casos ofrecen la oportunidad de analizar cómo el software modifica nuestr
 ### Presentación del caso
 
 ### La hibridación de medios
-
-### Análisis desde las ideas de Lev Manovich
 
 ### Experiencia práctica y reflexión personal
 
