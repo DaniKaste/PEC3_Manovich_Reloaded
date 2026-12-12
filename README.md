@@ -104,6 +104,8 @@ También puede convertirse en el punto de partida para acceder a información re
 ### Experiencia práctica y reflexión personal
 
 ### Recursos multimedia
+<img width="1220" height="2368" alt="Screenshot_2026-12-12-13-18-16-775_com google android googlequicksearchbox~2" src="https://github.com/user-attachments/assets/83b54264-1be2-4b84-9d1f-7454817f3ffe" /> Figura 2. Ejemplo de búsqueda visual realizada mediante Google Lens. Captura de elaboración propia.
+
 
 ---
 
