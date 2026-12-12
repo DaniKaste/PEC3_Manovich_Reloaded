@@ -12,6 +12,8 @@
 
 ## Introducción
 
+La evolución del software ha transformado nuestra manera de crear, consumir e interpretar contenidos digitales. En el software toma el mando, Lev Manovich analiza cómo la combinación de diferentes medios y técnicas dentro de un mismo entorno informático da lugar a nuevas formas de expresión y comunicación.
+
 ## Caso 1. Runway ML: la hibridación entre creación audiovisual e inteligencia artificial
 
 ### Presentación del caso
