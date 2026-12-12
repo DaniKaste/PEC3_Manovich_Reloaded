@@ -14,7 +14,15 @@
 
 La evolución del software ha transformado nuestra manera de crear, consumir e interpretar contenidos digitales. En el _software toma el mando_, Lev Manovich analiza cómo la combinación de diferentes medios y técnicas dentro de un mismo entorno informático da lugar a nuevas formas de expresión y comunicación.
 
-## Caso 1. Runway ML: la hibridación entre creación audiovisual e inteligencia artificial
+Este fenómeno, conocido como **hibridación**, permite comprender muchas de las herramientas digitales actuales.
+
+Para esta activad he seleccionado dos casos que muestran diferentes aplicaciones de inteligencia artificial: Runway (IA) y Google Lens.
+
+Runway permite estudiar cómo el software interviene en la creación de imágenes y vídeos, mientras que Google Lens transforma las imágenes capturadas con una cámara en una herramienta de búsqueda de información.
+
+Ambos casos ofrecen la oportunidad de analizar cómo el software modifica nuestra relación con los contenidos visuales.
+
+## Caso 1. Runway (IA): la hibridación entre creación audiovisual e inteligencia artificial
 
 ### Presentación del caso
 
