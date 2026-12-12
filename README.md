@@ -6,7 +6,7 @@
 
 **Asignatura:** Cultura Digital
 
-**Universidad:** Universitat Oberta de Catalunya (UOC)
+**Fecha:** 12/12/2026
 
 ---
 
