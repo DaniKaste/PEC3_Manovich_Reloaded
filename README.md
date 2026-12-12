@@ -57,7 +57,7 @@ Para explorar Runway realicé una prueba de generación de imágenes.
 Introduje una descripción de una ciudad futurista nocturna, con vehículos voladores y edificios iluminados mediante luces de neón.
 La plataforma generó una imagen que representaba los elementos solicitados.
 
-(./img/Figura 1.png) Figura 1. Imagen generada mediante Runway ML a partir de una descripción textual. Elaboración propia (2026) con asistente de inteligencia artificial.
+<img src="img/Figura 1.png" alt="Descripción breve" width="400" /> Figura 1. Imagen generada mediante Runway ML a partir de una descripción textual. Elaboración propia (2026) con asistente de inteligencia artificial.
 
 Durante la prueba también comprobé que las herramientas de generación de vídeo a las que intenté acceder requerían una suscripción de pago.
 
