@@ -75,7 +75,32 @@ Esta experiencia permite plantear dos cuestiones para desarrollar el ensayo:
 
 ### Presentación del caso
 
+Google Lens es una herramienta que permite realizar búsquedas de información utilizando imágenes.
+
+A diferencia de los buscadores tradicionales, donde el usuario introduce palabras para encontrar resultados, Google Lens permite utilizar fotografías, capturas de pantalla o imágenes capturadas mediante la cámara de un dispositivo móvil.
+
+Esta característica transforma la fotografía en un medio de interacción con la información digital.
+El usuario puede, por ejemplo, fotografiar un objeto para buscar productos similares, identificar determinados elementos o reconocer texto para traducirlo.
+El interés de Google Lens para esta actividad reside en la combinación de fotografía, visión artificial, procesamiento de información y búsqueda web.
+
 ### La hibridación de medios
+
+Google Lens combina diferentes tecnologías que tradicionalmente cumplían funciones separadas.
+
+**Fotografía digital**: permite capturar una representación visual del entorno.
+
+**Visión artificial**: analiza las características de la imagen para identificar elementos relevantes.
+
+**Motores de búsqueda**: relacionan la información visual con contenidos disponibles en Internet.
+
+**Procesamiento del lenguaje**: permite reconocer y traducir textos presentes en las imágenes.
+
+**Interfaz interactiva**: presenta resultados que el usuario puede consultar y utilizar.
+
+La hibridación se produce cuando estas tecnologías dejan de funcionar como herramientas independientes y pasan a formar parte de una misma experiencia.
+Una fotografía ya no sirve únicamente para conservar un recuerdo o documentar una situación.
+
+También puede convertirse en el punto de partida para acceder a información relacionada con aquello que estamos observando.
 
 ### Experiencia práctica y reflexión personal
 
