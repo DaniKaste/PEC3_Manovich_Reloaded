@@ -104,7 +104,7 @@ También puede convertirse en el punto de partida para acceder a información re
 ### Experiencia práctica y reflexión personal
 
 ### Recursos multimedia
-  <img src="Figura 2.png" alt="Descripción breve" width="1000" />
+  <img src="img/Figura 2.png" alt="Descripción breve" width="1000" />
 Figura 2. Ejemplo de búsqueda visual realizada mediante Google Lens. Captura de elaboración propia.
 
 ---
