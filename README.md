@@ -105,7 +105,7 @@ También puede convertirse en el punto de partida para acceder a información re
 
 ### Recursos multimedia
 <div align="center">
-  <img src="Figura 2.png" alt="Descripción breve" width="400" />
+  <img src="Figura2.png" alt="Descripción breve" width="400" />
 </div>
 Figura 2. Ejemplo de búsqueda visual realizada mediante Google Lens. Captura de elaboración propia.
 
