@@ -133,11 +133,11 @@ Esta comparación permite superar las ideas de Manovich sobre el papel del softw
 
 ## Bibliografía
 
-** Manovich, L.** (2013). _El software toma el mando._ Editorial UOC
+**Manovich, L.** (2013). _El software toma el mando._ Editorial UOC
 
-** Runway. (s.f).** _Runway_. https://runwayml.com
+**Runway. (s.f).** _Runway_. https://runwayml.com
 
-** Google. (s.f).** _Google Lens features_. https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/
+**Google. (s.f).** _Google Lens features_. https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/
 
 ## Declaración de uso de inteligencia artificial
 
