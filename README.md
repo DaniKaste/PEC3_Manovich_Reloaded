@@ -144,5 +144,3 @@ Esta comparación permite superar las ideas de Manovich sobre el papel del softw
 Para la preparación de esta actividad se ha utilizado Microsoft Copilot como herramienta de apoyo en la selección de los casos de estudio, la identificación de posibles fuentes documentales y la revisión de la estructura del trabajo.
 
 También se ha utilizado Runway IA para realizar una prueba práctica de generación de imágenes mediante inteligencia artificial.
-
-## Licencia
