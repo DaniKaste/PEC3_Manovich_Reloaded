@@ -57,8 +57,6 @@ Para explorar Runway realicé una prueba de generación de imágenes.
 Introduje una descripción de una ciudad futurista nocturna, con vehículos voladores y edificios iluminados mediante luces de neón.
 La plataforma generó una imagen que representaba los elementos solicitados.
 
-<img src="img/Figura 1.png" alt="Descripción breve" width="1000" /> Figura 1. Imagen generada mediante Runway ML a partir de una descripción textual. Elaboración propia (2026) con asistente de inteligencia artificial.
-
 Durante la prueba también comprobé que las herramientas de generación de vídeo a las que intenté acceder requerían una suscripción de pago.
 
 Esta experiencia permite plantear dos cuestiones para desarrollar el ensayo:
@@ -68,7 +66,11 @@ Esta experiencia permite plantear dos cuestiones para desarrollar el ensayo:
      
 ### Recursos multimedia
 
----
+<img src="img/Figura 1.png" alt="Descripción breve" width="1000" /> Figura 1. Imagen generada mediante Runway ML a partir de una descripción textual. Elaboración propia (2026) con asistente de inteligencia artificial.
+
+### Enlaces de interés:
+  - https://runwayml.com
+  - https://runwayml.com/research/introducing-runway-gen-4
 
 ## Caso 2. Google Lens: la hibridación entre fotografía y búsqueda visual
 
