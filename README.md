@@ -103,6 +103,15 @@ También puede convertirse en el punto de partida para acceder a información re
 
 ### Experiencia práctica y reflexión personal
 
+Para comprobar el funcionamiento de Google Lens, realicé una prueba utilizando una imagen descargada de Internet en la que aparecía un reloj de pulsera. Introduje la imagen en Google Lens y observé cómo la herramienta identificaba el reloj y mostraba fotografías de productos similares, información relacionada y  diferentes precios de venta. 
+
+Lo que me pareció más interesante fue comprobar cómo una simple fotografía podía convertirse en una búsqueda de información sin necesidad de escribir el nombre del producto ni conocer su marca o modelo.
+
+Esta esta experiencia me permitió comprender mejor el concepto de hibridación planteado por Manovich, ya que Google Lens combina la fotografía digital, el reconocimiento de imágenes y los motores de búsqueda en una misma herramienta.
+Considero que esta tecnología facilita el acceso a la información y transforma nuestra manera de interactuar con las imágenes. Sin embargo, también plantea una reflexión: ¿hasta qué punto podemos confiar en que los resultados ofrecidos por los algoritmos sean siempre precisos?
+
+La prueba demuestra cómo el software puede ampliar las funciones tradicionales de una fotografía, convirtiéndola en una herramienta interactiva para acceder a información digital.
+
 ### Recursos multimedia
 <div align="center">
   <img src="img/Figura2.png" alt="Descripción breve" width="400" />
