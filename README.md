@@ -122,7 +122,20 @@ Figura 2. Ejemplo de búsqueda visual realizada mediante Google Lens. Captura de
 
 ## Conclusiones
 
+Runway IA y Google Lens permiten observar dos manifestaciones diferentes de la hibridación digital.
+
+Mientras Runway utiliza la inteligencia artificial para generar y transformar contenidos visuales, Google Lens emplea técnicas de reconocimiento y búsqueda para relacionar imágenes con información digital.
+En ambos casos, el software transforma las funciones tradicionales de los medios visuales.
+
+La principal diferencia reside en la dirección del proceso: Runway permite partir de instrucciones para producir imágenes, mientras que Google Lens utiliza imágenes existentes para obtener información.
+
+Esta comparación permite superar las ideas de Manovich sobre el papel del software en la transformación de los medios y plantear cómo la inteligencia artificial está ampliando las posibilidades de creación e interacción digital.
+
 ## Bibliografía
+
+** Manovich, L.** (2013). _El software toma el mando._ Editorial UOC
+** Runway. (s.f).** _Runway_. https://runwayml.com
+** Google. (s.f).** _Google Lens features_. https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/
 
 ## Declaración de uso de inteligencia artificial
 
