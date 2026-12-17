@@ -120,7 +120,9 @@ La prueba demuestra cómo el software puede ampliar las funciones tradicionales 
 </div>  
 Figura 2. Ejemplo de búsqueda visual realizada mediante Google Lens. Captura de elaboración propia (2026).
 
----
+### Enlaces de interés
+
+  - https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/
 
 ## Conclusiones
 
