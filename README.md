@@ -111,7 +111,7 @@ Para comprobar el funcionamiento de Google Lens, realicé una prueba utilizando 
 Lo que me pareció más interesante fue comprobar cómo una simple fotografía podía convertirse en una búsqueda de información sin necesidad de escribir el nombre del producto ni conocer su marca o modelo.
 
 Esta experiencia me permitió comprender mejor el concepto de hibridación planteado por Manovich, ya que Google Lens combina la fotografía digital, el reconocimiento de imágenes y los motores de búsqueda en una misma herramienta.
-Considero que esta tecnología facilita el acceso a la información y transforma nuestra manera de interactuar con las imágenes. Sin embargo, también plantea una reflexión: ¿hasta qué punto podemos confiar en que los resultados ofrecidos por los algoritmos sean siempre precisos?
+Considero que esta tecnología facilita el acceso a la información y transforma nuestra manera de interactuar con las imágenes.
 
 La prueba demuestra cómo el software puede ampliar las funciones tradicionales de una fotografía, convirtiéndola en una herramienta interactiva para acceder a información digital.
 
