@@ -47,7 +47,7 @@ Para analizar Runway desde la perspectiva de Manovich, conviene identificar los 
 
 **Producción audiovisual**: los resultados pueden integrarse en procesos de edición animación y creación cinematografica.
 
-Lo interesante no es únicamente que estas funciones convivan dentro de una plataforma, sino que el lenguaje escrito se convierte en una forma de controlar la producción visual.
+Lo interesante no es únicamente que estas funciones convivan dentro de una plataforma, sino que el lenguaje escrito se convierte en una forma de controlar la producción visual. Manovich (2013) diferencia la multimedia, donde los medios pueden coexistir, de la hibridación, donde se combinan sus técnicas y formas de funcionamiento para producir una experiencia nueva.
 Esta transformación permite plantear que Runway representa una hibridación entre la escritura, la creación de imágenes y los procedimientos propios de la producción audiovisual.
 
 ### Experiencia práctica y reflexión personal
@@ -83,6 +83,8 @@ A diferencia de los buscadores tradicionales, donde el usuario introduce palabra
 
 Esta característica transforma la fotografía en un medio de interacción con la información digital.
 El usuario puede, por ejemplo, fotografiar un objeto para buscar productos similares, identificar determinados elementos o reconocer texto para traducirlo.
+Google publicó un artículo explicando diferentes funciones de Lens, entre ellas la búsqueda visual, la identificación de objetos y la tarducción de textos (Google, 2023)
+
 El interés de Google Lens para esta actividad reside en la combinación de fotografía, visión artificial, procesamiento de información y búsqueda web.
 
 ### La hibridación de medios
@@ -142,7 +144,9 @@ Esta comparación permite superar las ideas de Manovich sobre el papel del softw
 
 **Runway. (s.f).** _Runway_. https://runwayml.com
 
-**Google. (s.f).** _Google Lens features_. https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/
+**Runway. (s.f).** Introducing Runway Gen-4. https://runway.com/research/introducing-runway-gen-4
+
+**Google. (2023, 14 de junio).** 8 ways Google Lens can help make your life easier. https://blog.google/products-and-platforms/devices/google-lens/google-lens-features/
 
 ## Declaración de uso de inteligencia artificial
 
