@@ -1,6 +1,5 @@
 # PEC3_Manovich_Reloaded
 
-## La inteligencia artificial como herramienta de creación e interpretación visual
 
 **Autor:** Daniel Castellanos Martínez
 
