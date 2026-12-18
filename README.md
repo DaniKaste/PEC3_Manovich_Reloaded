@@ -66,7 +66,7 @@ Esta experiencia permite plantear dos cuestiones para desarrollar el ensayo:
      
 ### Recursos multimedia
 
-<img src="img/Figura 1.png" alt="Descripción breve" width="1000" /> Figura 1. Imagen generada mediante Runway ML a partir de una descripción textual. Elaboración propia (2026) con asistente de inteligencia artificial.
+img/Figura%201.png Figura 1. Imagen generada mediante Runway ML a partir de una descripción textual. Elaboración propia (2026) con asistente de inteligencia artificial.
 
 ### Enlaces de interés
 
