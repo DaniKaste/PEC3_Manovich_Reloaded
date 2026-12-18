@@ -47,7 +47,7 @@ Para analizar Runway desde la perspectiva de Manovich, conviene identificar los 
 
 **Producción audiovisual**: los resultados pueden integrarse en procesos de edición animación y creación cinematografica.
 
-Lo interesante no es únicamente que estas funciones convivan dentro de una plataforma, sino que el lenguaje escrito se convierte en una forma de controlar la producción visual. Manovich diferencia la multimedia, donde los medios pueden coexistir, de la hibridación, donde se combinan sus técnicas y formas de funcionamiento para producir una experiencia nueva. (Manovich 2013)
+Lo interesante no es únicamente que estas funciones convivan dentro de una plataforma, sino que el lenguaje escrito se convierte en una forma de controlar la producción visual. Manovich diferencia la multimedia, donde los medios pueden coexistir, de la hibridación, donde se combinan sus técnicas y formas de funcionamiento para producir una experiencia nueva. (Manovich, 2013)
 Esta transformación permite plantear que Runway representa una hibridación entre la escritura, la creación de imágenes y los procedimientos propios de la producción audiovisual.
 
 ### Experiencia práctica y reflexión personal
