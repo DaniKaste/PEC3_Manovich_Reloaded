@@ -47,7 +47,7 @@ Para analizar Runway desde la perspectiva de Manovich, conviene identificar los 
 
 **Producción audiovisual**: los resultados pueden integrarse en procesos de edición animación y creación cinematografica.
 
-Lo interesante no es únicamente que estas funciones convivan dentro de una plataforma, sino que el lenguaje escrito se convierte en una forma de controlar la producción visual. Manovich (2013) diferencia la multimedia, donde los medios pueden coexistir, de la hibridación, donde se combinan sus técnicas y formas de funcionamiento para producir una experiencia nueva.
+Lo interesante no es únicamente que estas funciones convivan dentro de una plataforma, sino que el lenguaje escrito se convierte en una forma de controlar la producción visual. Manovich diferencia la multimedia, donde los medios pueden coexistir, de la hibridación, donde se combinan sus técnicas y formas de funcionamiento para producir una experiencia nueva. (Manovich 2013)
 Esta transformación permite plantear que Runway representa una hibridación entre la escritura, la creación de imágenes y los procedimientos propios de la producción audiovisual.
 
 ### Experiencia práctica y reflexión personal
@@ -101,7 +101,7 @@ Google Lens combina diferentes tecnologías que tradicionalmente cumplían funci
 
 **Interfaz interactiva**: presenta resultados que el usuario puede consultar y utilizar.
 
-La hibridación se produce cuando estas tecnologías dejan de funcionar como herramientas independientes y pasan a formar parte de una misma experiencia.
+La hibridación se produce cuando estas tecnologías dejan de funcionar como herramientas independientes y pasan a formar parte de una misma experiencia (Manovich, 2013).
 Una fotografía ya no sirve únicamente para conservar un recuerdo o documentar una situación.
 
 También puede convertirse en el punto de partida para acceder a información relacionada con aquello que estamos observando.
@@ -137,6 +137,17 @@ En ambos casos, el software transforma las funciones tradicionales de los medios
 La principal diferencia reside en la dirección del proceso: Runway permite partir de instrucciones para producir imágenes, mientras que Google Lens utiliza imágenes existentes para obtener información.
 
 Esta comparación permite superar las ideas de Manovich sobre el papel del software en la transformación de los medios y plantear cómo la inteligencia artificial está ampliando las posibilidades de creación e interacción digital.
+
+Para comprender mejor los dos casos analizados, resulta interesante distinguir entre multimedia e hibridación, siguiendo las ideas de Manovich (2013). Mientras que la multimedia permite reunir distintos medios en un mismo entorno, la hibridación combina sus técnicas y funciones para generar nuevas experiencias digitales.
+
+| Caso | | Multimedia | Hibridación |
+|---|---|---|
+| **Runway IA** | Una aplicación que reúne texto, imágenes y vídeos. | Las instrucciones escritas intervienen directamente en la generación de imágenes y vídeos mediante inteligencia artificial. |
+| **Google Lens** | Una página que muestra fotografías junto a textos y enlaces. | El contenido de una fotografía se utiliza para realizar búsquedas y obtener información relacionada con los objetos representados. |
+
+Esta comparación permite observar que ambos casos van más allá de la simple convivencia de diferentes medios. En Runway IA, el lenguaje escrito se transforma en una herramienta de creación visual, mientras que en Google Lens la fotografía adquiere una nueva función como instrumento de búsqueda de información.
+
+Por tanto, considero que ambos ejemplos representan procesos de hibridación, ya que el software combina funciones de diferentes medios y genera posibilidades de interacción que no existirían de la misma manera por separado.
 
 ## Bibliografía
 
