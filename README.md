@@ -12,7 +12,7 @@
 
 ## Introducción
 
-La evolución del software ha transformado nuestra manera de crear, consumir e interpretar contenidos digitales. En el _software toma el mando_, (Manovich, 2013) analiza cómo la combinación de diferentes medios y técnicas dentro de un mismo entorno informático da lugar a nuevas formas de expresión y comunicación.
+La evolución del software ha transformado nuestra manera de crear, consumir e interpretar contenidos digitales. En el _software toma el mando_ (Manovich, 2013) analiza cómo la combinación de diferentes medios y técnicas dentro de un mismo entorno informático da lugar a nuevas formas de expresión y comunicación.
 
 Este fenómeno, conocido como **hibridación**, permite comprender muchas de las herramientas digitales actuales.
 
