@@ -102,7 +102,6 @@ Google Lens combina diferentes tecnologías que tradicionalmente cumplían funci
 
 La hibridación se produce cuando estas tecnologías dejan de funcionar como herramientas independientes y pasan a formar parte de una misma experiencia (Manovich, 2013).
 Una fotografía ya no sirve únicamente para conservar un recuerdo o documentar una situación.
-
 También puede convertirse en el punto de partida para acceder a información relacionada con aquello que estamos observando.
 
 ### Experiencia práctica y reflexión personal
