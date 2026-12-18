@@ -138,8 +138,8 @@ Esta comparación permite superar las ideas de Manovich sobre el papel del softw
 
 Para comprender mejor los dos casos analizados, resulta interesante distinguir entre multimedia e hibridación, siguiendo las ideas de Manovich (2013). Mientras que la multimedia permite reunir distintos medios en un mismo entorno, la hibridación combina sus técnicas y funciones para generar nuevas experiencias digitales.
 
-| Caso | | Multimedia | Hibridación |
-|:---|:---|:---|
+| Caso |  Multimedia | Hibridación |
+|---|---|---|
 | **Runway IA** | Una aplicación que reúne texto, imágenes y vídeos. | Las instrucciones escritas intervienen directamente en la generación de imágenes y vídeos mediante inteligencia artificial. |
 | **Google Lens** | Una página que muestra fotografías junto a textos y enlaces. | El contenido de una fotografía se utiliza para realizar búsquedas y obtener información relacionada con los objetos representados. |
 
