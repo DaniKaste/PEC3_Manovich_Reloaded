@@ -85,7 +85,6 @@ Esta característica transforma la fotografía en un medio de interacción con l
 El usuario puede, por ejemplo, fotografiar un objeto para buscar productos similares, identificar determinados elementos o reconocer texto para traducirlo.
 Google publicó un artículo explicando diferentes funciones de Lens, entre ellas la búsqueda visual, la identificación de objetos y la tarducción de textos (Google, 2023)
 
-El interés de Google Lens para esta actividad reside en la combinación de fotografía, visión artificial, procesamiento de información y búsqueda web.
 
 ### La hibridación de medios
 
